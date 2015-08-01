@@ -1,92 +1,102 @@
 ```sh
-./xor --config-path "." --archive-path "/tmp" --archive-name "xor" --web-path "/tmp" --check-stop --best
-  0        16     0.510         6        10    13.441        
-  1        14     0.373         6         9    11.841        
-  2        40     1.299         7        11    13.554        
-  3        23     0.655         6         9    12.342        
-  4        67     2.966        12        29    12.924        
-  5        10     0.274         6         9    11.606        
-  6        41     1.426        10        16    13.750        
-  7         8     0.206         6         8    10.202        
-  8       100     5.597                                Yes   No solution found
-  9        42     1.465         7        13    15.401        
+./xor --config-path "." --archive-path "/tmp" --archive-name "xor" --web-path "/tmp" --check-stop -best
+Run   Iters.   Seconds    Nodes     Conns    Fitness   Fail   Comment 
+--- --------- --------- --------- --------- --------- ------ ---------
+  0        25     1.234        10        18    12.793        
+  1        22     0.983         6         9    13.498        
+  2        75     6.225        11        27    15.995        
+  3        32     1.890         8        15    15.998        
+  4        27     1.425         6        10    12.738        
+  5        44     2.788         8        15    16.000        
+  6        16     0.676         5         7    12.776        
+  7        60     4.793        14        34    15.162        
+  8        25     1.328         8        14    12.970        
+  9        98    12.014        29        68    15.988        
 
 Summary for trials excluding failures (and time for skipped)
       Iters.   Seconds    Nodes     Conns    Fitness
 --- --------- --------- --------- --------- ---------
-MIN         8     0.206         6         8    10.202        
-AVG        29     1.019         7        13    12.784        
-MAX        67     2.966        12        29    15.401        
+MIN        16     0.676         5         7    12.738        
+AVG        42     3.336        10        22    14.392        
+MAX        98    12.014        29        68    16.000        
 
 Evaluation of best genome for trial 0
-XOR Evaluation for genome 2448
+XOR Evaluation for genome 3934
 ------------------------------------------
-For {0,0}, expected 0. output was 0.000218
-For {0,1}, expected 1. output was 0.992945
-For {1,0}, expected 1. output was 0.996862
-For {1,1}, expected 0. output was 0.323426
+For {0,0}, expected 0. output was 0.000108
+For {0,1}, expected 1. output was 0.999432
+For {1,0}, expected 1. output was 1.000000
+For {1,1}, expected 0. output was 0.422576
 
 Evaluation of best genome for trial 1
-XOR Evaluation for genome 2174
-------------------------------------------
-For {0,0}, expected 0. output was 0.001358
-For {0,1}, expected 1. output was 0.764563
-For {1,0}, expected 1. output was 0.682394
-For {1,1}, expected 0. output was 0.004483
-
-Evaluation of best genome for trial 2
-XOR Evaluation for genome 6227
+XOR Evaluation for genome 3435
 ------------------------------------------
 For {0,0}, expected 0. output was 0.000000
-For {0,1}, expected 1. output was 0.999856
-For {1,0}, expected 1. output was 0.756654
-For {1,1}, expected 0. output was 0.074938
+For {0,1}, expected 1. output was 1.000000
+For {1,0}, expected 1. output was 0.690634
+For {1,1}, expected 0. output was 0.016699
+
+Evaluation of best genome for trial 2
+XOR Evaluation for genome 11550
+------------------------------------------
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 0.999320
+For {1,0}, expected 1. output was 1.000000
+For {1,1}, expected 0. output was 0.000000
 
 Evaluation of best genome for trial 3
-XOR Evaluation for genome 3536
+XOR Evaluation for genome 4992
 ------------------------------------------
-For {0,0}, expected 0. output was 0.027085
-For {0,1}, expected 1. output was 0.979287
-For {1,0}, expected 1. output was 0.964338
-For {1,1}, expected 0. output was 0.403459
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 0.999998
+For {1,0}, expected 1. output was 1.000000
+For {1,1}, expected 0. output was 0.000205
 
 Evaluation of best genome for trial 4
-XOR Evaluation for genome 10305
+XOR Evaluation for genome 4218
 ------------------------------------------
-For {0,0}, expected 0. output was 0.387231
-For {0,1}, expected 1. output was 0.983020
-For {1,0}, expected 1. output was 0.999168
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 0.569199
+For {1,0}, expected 1. output was 0.999848
 For {1,1}, expected 0. output was 0.000000
 
 Evaluation of best genome for trial 5
-XOR Evaluation for genome 1533
-------------------------------------------
-For {0,0}, expected 0. output was 0.132935
-For {0,1}, expected 1. output was 0.820976
-For {1,0}, expected 1. output was 0.843215
-For {1,1}, expected 0. output was 0.124458
-
-Evaluation of best genome for trial 6
-XOR Evaluation for genome 6307
-------------------------------------------
-For {0,0}, expected 0. output was 0.000008
-For {0,1}, expected 1. output was 0.962656
-For {1,0}, expected 1. output was 0.995225
-For {1,1}, expected 0. output was 0.249722
-
-Evaluation of best genome for trial 7
-XOR Evaluation for genome 1317
-------------------------------------------
-For {0,0}, expected 0. output was 0.269005
-For {0,1}, expected 1. output was 0.963002
-For {1,0}, expected 1. output was 0.980832
-For {1,1}, expected 0. output was 0.480814
-
-Evaluation of best genome for trial 9
-XOR Evaluation for genome 6535
+XOR Evaluation for genome 6882
 ------------------------------------------
 For {0,0}, expected 0. output was 0.000000
-For {0,1}, expected 1. output was 0.925483
-For {1,0}, expected 1. output was 0.999461
-For {1,1}, expected 0. output was 0.000581
+For {0,1}, expected 1. output was 1.000000
+For {1,0}, expected 1. output was 0.999994
+For {1,1}, expected 0. output was 0.000000
+
+Evaluation of best genome for trial 6
+XOR Evaluation for genome 2549
+------------------------------------------
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 0.977564
+For {1,0}, expected 1. output was 1.000000
+For {1,1}, expected 0. output was 0.403270
+
+Evaluation of best genome for trial 7
+XOR Evaluation for genome 9250
+------------------------------------------
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 1.000000
+For {1,0}, expected 1. output was 0.893853
+For {1,1}, expected 0. output was 0.000000
+
+Evaluation of best genome for trial 8
+XOR Evaluation for genome 3912
+------------------------------------------
+For {0,0}, expected 0. output was 0.000000
+For {0,1}, expected 1. output was 1.000000
+For {1,0}, expected 1. output was 0.601435
+For {1,1}, expected 0. output was 0.000025
+
+Evaluation of best genome for trial 9
+XOR Evaluation for genome 15157
+------------------------------------------
+For {0,0}, expected 0. output was 0.001479
+For {0,1}, expected 1. output was 1.000000
+For {1,0}, expected 1. output was 1.000000
+For {1,1}, expected 0. output was 0.000046
 ```
