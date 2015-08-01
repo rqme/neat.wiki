@@ -1,22 +1,22 @@
 ```sh
 ./xor --config-path "." --archive-path "/tmp" --archive-name "xor" --web-path "/tmp" --check-stop --best
-Run   Iters.   Seconds    Nodes     Conns    Fitness   Fail   Comment 
---- --------- --------- --------- --------- --------- ------ ---------
-  0     0.510        16         6        10    13.441        
-  1     0.373        14         6         9    11.841        
-  2     1.299        40         7        11    13.554        
-  3     0.655        23         6         9    12.342        
-  4     2.966        67        12        29    12.924        
-  5     0.274        10         6         9    11.606        
-  6     1.426        41        10        16    13.750        
-  7     0.206         8         6         8    10.202        
-  8     5.597       100                                Yes   No solution found
-  9     1.465        42         7        13    15.401        
+  0        16     0.510         6        10    13.441        
+  1        14     0.373         6         9    11.841        
+  2        40     1.299         7        11    13.554        
+  3        23     0.655         6         9    12.342        
+  4        67     2.966        12        29    12.924        
+  5        10     0.274         6         9    11.606        
+  6        41     1.426        10        16    13.750        
+  7         8     0.206         6         8    10.202        
+  8       100     5.597                                Yes   No solution found
+  9        42     1.465         7        13    15.401        
 
 Summary for trials excluding failures (and time for skipped)
-MIN     0.206         8         6         8    10.202        
-AVG     1.019        29         7        13    12.784        
-MAX     2.966        67        12        29    15.401        
+      Iters.   Seconds    Nodes     Conns    Fitness
+--- --------- --------- --------- --------- ---------
+MIN         8     0.206         6         8    10.202        
+AVG        29     1.019         7        13    12.784        
+MAX        67     2.966        12        29    15.401        
 
 Evaluation of best genome for trial 0
 XOR Evaluation for genome 2448
