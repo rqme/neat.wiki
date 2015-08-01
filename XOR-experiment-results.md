@@ -1,3 +1,4 @@
+```sh
 ./xor --config-path "." --archive-path "/tmp" --archive-name "xor" --web-path "/tmp" --check-stop --best
 Run   Iters.   Seconds    Nodes     Conns    Fitness   Fail   Comment 
 --- --------- --------- --------- --------- --------- ------ ---------
@@ -88,3 +89,4 @@ For {0,0}, expected 0. output was 0.000000
 For {0,1}, expected 1. output was 0.925483
 For {1,0}, expected 1. output was 0.999461
 For {1,1}, expected 0. output was 0.000581
+```
