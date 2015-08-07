@@ -30,6 +30,14 @@ AVG        41    12.616        15        36   295.775
 MAX        74    23.713        17        43   297.217        
 ```
 
+Run|Result|Run|Result
+---|------|---|------
+ 0 |![](https://github.com/rqme/neat/wiki/maze-fit-medium-0.png)| 5 | ![](https://github.com/rqme/neat/wiki/maze-fit-medium-5.png)
+ 1 |![](https://github.com/rqme/neat/wiki/maze-fit-medium-1.png)| 6 | ![](https://github.com/rqme/neat/wiki/maze-fit-medium-6.png)
+ 2 |![](https://github.com/rqme/neat/wiki/maze-fit-medium-2.png)| 7 | ![](https://github.com/rqme/neat/wiki/maze-fit-medium-7.png)
+ 3 |![](https://github.com/rqme/neat/wiki/maze-fit-medium-3.png)| 8 | ![](https://github.com/rqme/neat/wiki/maze-fit-medium-8.png)
+ 4 |![](https://github.com/rqme/neat/wiki/maze-fit-medium-4.png)| 9 | ![](https://github.com/rqme/neat/wiki/maze-fit-medium-9.png)
+
 ### Novelty search
 
 ```sh
@@ -55,3 +63,11 @@ MIN         9     2.256        14        27   295.157
 AVG        31     9.313        14        32   296.256        
 MAX        67    21.040        15        40   297.335        
 ```
+
+ Run|Result|Run|Result
+---|------|---|------
+0 |![](https://github.com/rqme/neat/wiki/maze-nov-medium-0.png)| 5 | ![](https://github.com/rqme/neat/wiki/maze-nov-medium-5.png)
+ 1 |![](https://github.com/rqme/neat/wiki/maze-nov-medium-1.png)| 6 | ![](https://github.com/rqme/neat/wiki/maze-nov-medium-6.png)
+ 2 |![](https://github.com/rqme/neat/wiki/maze-nov-medium-2.png)| 7 | ![](https://github.com/rqme/neat/wiki/maze-nov-medium-7.png)
+ 3 |![](https://github.com/rqme/neat/wiki/maze-nov-medium-3.png)| 8 | ![](https://github.com/rqme/neat/wiki/maze-nov-medium-8.png)
+ 4 |![](https://github.com/rqme/neat/wiki/maze-nov-medium-4.png)| 9 | ![](https://github.com/rqme/neat/wiki/maze-nov-medium-9.png)
